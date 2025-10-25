@@ -1,0 +1,14 @@
+[build]
+target = "aarch64-apple-ios"
+
+[target.aarch64-apple-ios]
+linker = "clang"
+rustflags = [
+    "-C", "link-arg=-fuse-ld=/usr/lib/llvm/20/bin/ld64.lld",
+    "-C", "link-arg=-isysroot/home/cole/.cargo/git/checkouts/ios-sys-5a0a98e42d081e72/af873b2/submodules/sdks/iPhoneOS16.5.sdk",
+    "-C", "link-arg=-target",
+    "-C", "link-arg=arm64-apple-ios16.0",
+    "-C", "link-arg=-Wl,-platform_version,ios,16.0,16.5",
+    "-C", "link-arg=-arch",
+    "-C", "link-arg=arm64",
+]

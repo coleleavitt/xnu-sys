@@ -1,0 +1,24 @@
+[package]
+name = "xnu-sys"
+version = "0.1.0"
+edition = "2021"
+authors = ["Cole <cole@unwrap.rs>"]
+license = "MIT OR Apache-2.0"
+description = "Raw FFI bindings to XNU kernel APIs for iOS and macOS"
+repository = "https://github.com/coleleavitt/ellekit-rs"
+keywords = ["xnu", "mach", "kernel", "ios", "macos"]
+categories = ["external-ffi-bindings", "os::macos-apis", "no-std"]
+links = "xnu"
+
+[dependencies]
+# Re-use ios-sys for basic Mach types
+ios-sys = { git = "https://github.com/coleleavitt/ios-sys.git", branch = "main" }
+
+[build-dependencies]
+bindgen = "0.72"
+
+[features]
+default = []
+
+[package.metadata.docs.rs]
+targets = ["aarch64-apple-ios", "aarch64-apple-darwin"]

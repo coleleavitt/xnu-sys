@@ -1,0 +1,24 @@
+# Rust build directory
+/target/
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+
+# Cargo
+Cargo.lock
+
+# Keep .gitignore
+!/.gitignore
+submodules/
