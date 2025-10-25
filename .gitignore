@@ -21,4 +21,3 @@ Cargo.lock
 
 # Keep .gitignore
 !/.gitignore
-submodules/
