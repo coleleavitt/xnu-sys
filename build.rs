@@ -4,12 +4,13 @@ use std::path::PathBuf;
 fn main() {
     println!("cargo:rerun-if-changed=build.rs");
     println!("cargo:rerun-if-changed=wrapper.h");
+    println!("cargo:rerun-if-changed=xnu_private.h");
 
     let target = env::var("TARGET").unwrap();
 
     // Only generate bindings for Apple platforms
     if !target.contains("apple") {
-        return;
+        panic!("xnu-sys can only be built for Apple platforms (iOS, macOS, etc.)");
     }
 
     // Get paths

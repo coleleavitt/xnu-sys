@@ -14,6 +14,9 @@
 /* Complete Mach API - all of osfmk/mach/ */
 #include <mach/mach.h>
 
+/* XNU Private APIs (extracted from kernel headers) */
+#include "xnu_private.h"
+
 /* ALL sys/ headers from iOS 16.5 SDK (alphabetically) */
 #include <sys/acl.h>
 #include <sys/aio.h>
